@@ -1,0 +1,334 @@
+{
+  "categories": [
+    "Início",
+    "Lançamentos",
+    "Em alta",
+    "Top 10",
+    "Filmes",
+    "Séries",
+    "Desenhos",
+    "Animes",
+    "Novelas",
+    "Esportes ao vivo",
+    "Ação",
+    "Comédia",
+    "Drama",
+    "Infantil"
+  ],
+  "services": [
+    "Netflix",
+    "Prime Video",
+    "HBO Max",
+    "Disney+",
+    "Apple TV+",
+    "Paramount+",
+    "Globoplay",
+    "SporTV",
+    "Premiere",
+    "ESPN",
+    "Combate",
+    "BandSports"
+  ],
+  "items": [
+    {
+      "id": "breaking-bad",
+      "title": "Breaking Bad",
+      "type": "Série",
+      "year": "2008",
+      "genre": "Drama • Crime",
+      "tag": "TOP 10",
+      "poster": "/j5k6ZTYqamPDZplCCXuokjJ2PoJ.jpg",
+      "description": "Walter White entra no mundo do crime e transforma sua vida."
+    },
+    {
+      "id": "better-call-saul",
+      "title": "Better Call Saul",
+      "type": "Série",
+      "year": "2015",
+      "genre": "Drama • Crime",
+      "tag": "ACLAIMADA",
+      "poster": "/zjg4jpK1Wp2kiRvtt5ND0kznako.jpg",
+      "description": "A trajetória de Jimmy McGill até se tornar Saul Goodman."
+    },
+    {
+      "id": "stranger-things",
+      "title": "Stranger Things",
+      "type": "Série",
+      "year": "2016",
+      "genre": "Ficção • Suspense",
+      "tag": "EM ALTA",
+      "poster": "/esKFbCWAGyUUNshT5HE5BIpvbcL.jpg",
+      "description": "Mistérios sobrenaturais surgem em uma pequena cidade."
+    },
+    {
+      "id": "the-last-of-us",
+      "title": "The Last of Us",
+      "type": "Série",
+      "year": "2023",
+      "genre": "Drama • Aventura",
+      "tag": "DESTAQUE",
+      "poster": "/uKvVjHNqB5VmOrdxqAt2F7J78ED.jpg",
+      "description": "Uma jornada de sobrevivência em um mundo devastado."
+    },
+    {
+      "id": "game-of-thrones",
+      "title": "Game of Thrones",
+      "type": "Série",
+      "year": "2011",
+      "genre": "Fantasia • Drama",
+      "tag": "FAVORITO",
+      "poster": "/1XS1oqL89opfnbLl8WnZU1O1uJx.jpg",
+      "description": "Famílias poderosas disputam o Trono de Ferro."
+    },
+    {
+      "id": "house-of-dragon",
+      "title": "A Casa do Dragão",
+      "type": "Série",
+      "year": "2022",
+      "genre": "Fantasia • Drama",
+      "tag": "EM ALTA",
+      "poster": "/7QMsOTMUswlwxJP0rTTZfmz2tX2.jpg",
+      "description": "A história da Casa Targaryen."
+    },
+    {
+      "id": "the-boys",
+      "title": "The Boys",
+      "type": "Série",
+      "year": "2019",
+      "genre": "Ação • Drama",
+      "tag": "POPULAR",
+      "poster": "/stTEycfG9928HYGEISBFaG1ngjM.jpg",
+      "description": "Heróis poderosos escondem um lado sombrio."
+    },
+    {
+      "id": "the-walking-dead",
+      "title": "The Walking Dead",
+      "type": "Série",
+      "year": "2010",
+      "genre": "Terror • Drama",
+      "tag": "CLÁSSICO",
+      "poster": "/xf9wuDcqlUPWABZNeDKPbZUjWx0.jpg",
+      "description": "Sobreviventes tentam reconstruir a vida após um apocalipse."
+    },
+    {
+      "id": "suits",
+      "title": "Suits",
+      "type": "Série",
+      "year": "2011",
+      "genre": "Drama",
+      "tag": "MARATONA",
+      "poster": "/vQiryp6LioFxQThywxbC6TuoDjy.jpg",
+      "description": "Um talento improvável entra em um grande escritório de advocacia."
+    },
+    {
+      "id": "friends",
+      "title": "Friends",
+      "type": "Série",
+      "year": "1994",
+      "genre": "Comédia",
+      "tag": "CLÁSSICO",
+      "poster": "/f496cm9enuEsZkSPzCwnTESEK5s.jpg",
+      "description": "Seis amigos dividem alegrias e confusões em Nova York."
+    },
+    {
+      "id": "wandinha",
+      "title": "Wandinha",
+      "type": "Série",
+      "year": "2022",
+      "genre": "Mistério • Comédia",
+      "tag": "EM ALTA",
+      "poster": "/9PFonBhy4cQy7Jz20NpMygczOkv.jpg",
+      "description": "Wandinha investiga mistérios em uma escola extraordinária."
+    },
+    {
+      "id": "the-office",
+      "title": "The Office",
+      "type": "Série",
+      "year": "2005",
+      "genre": "Comédia",
+      "tag": "PARA RIR",
+      "poster": "/qWnJzystrand.jpg",
+      "description": "O cotidiano nada convencional de um escritório."
+    },
+    {
+      "id": "the-batman",
+      "title": "The Batman",
+      "type": "Filme",
+      "year": "2022",
+      "genre": "Ação • Mistério",
+      "tag": "FILME",
+      "poster": "/74xTEgt7R36Fpooo50r9T25onhq.jpg",
+      "description": "Batman investiga crimes que ameaçam Gotham."
+    },
+    {
+      "id": "dune-two",
+      "title": "Duna: Parte Dois",
+      "type": "Filme",
+      "year": "2024",
+      "genre": "Ficção • Aventura",
+      "tag": "LANÇAMENTO",
+      "poster": "/1pdfLvkbY9ohJlCjQH2CZjjYVvJ.jpg",
+      "description": "Paul Atreides une forças com os Fremen."
+    },
+    {
+      "id": "oppenheimer",
+      "title": "Oppenheimer",
+      "type": "Filme",
+      "year": "2023",
+      "genre": "Drama • História",
+      "tag": "PREMIADO",
+      "poster": "/ptpr0kGAckfQkJeJIt8st5dglvd.jpg",
+      "description": "A história do físico responsável pelo Projeto Manhattan."
+    },
+    {
+      "id": "barbie",
+      "title": "Barbie",
+      "type": "Filme",
+      "year": "2023",
+      "genre": "Comédia • Fantasia",
+      "tag": "SUCESSO",
+      "poster": "/iuFNMS8U5cb6俗.jpg",
+      "description": "Uma aventura cor-de-rosa para além da Barbielândia."
+    },
+    {
+      "id": "spider-verse",
+      "title": "Homem-Aranha: Através do Aranhaverso",
+      "type": "Filme",
+      "year": "2023",
+      "genre": "Animação • Ação",
+      "tag": "ANIMAÇÃO",
+      "poster": "/8Vt6mWEReuy4Of61Lnj5XjU8L4F.jpg",
+      "description": "Miles Morales atravessa universos com outros Aranhas."
+    },
+    {
+      "id": "top-gun",
+      "title": "Top Gun: Maverick",
+      "type": "Filme",
+      "year": "2022",
+      "genre": "Ação • Aventura",
+      "tag": "AÇÃO",
+      "poster": "/62HCnUTziyWcpDaBO2i1DX17lka.jpg",
+      "description": "Maverick retorna para treinar uma nova geração de pilotos."
+    },
+    {
+      "id": "super-mario",
+      "title": "Super Mario Bros. O Filme",
+      "type": "Filme",
+      "year": "2023",
+      "genre": "Animação • Aventura",
+      "tag": "FAMÍLIA",
+      "poster": "/qNBAXBIQlnOthrVvA6mA2B5ggV6.jpg",
+      "description": "Mario e Luigi embarcam em uma aventura no Reino dos Cogumelos."
+    },
+    {
+      "id": "one-piece",
+      "title": "One Piece",
+      "type": "Anime",
+      "year": "1999",
+      "genre": "Aventura • Animação",
+      "tag": "ANIME",
+      "poster": "/cMD9YuzuA3UXUXu0SMPDq2P5lI.jpg",
+      "description": "Luffy e sua tripulação buscam o maior tesouro dos mares."
+    },
+    {
+      "id": "demon-slayer",
+      "title": "Demon Slayer",
+      "type": "Anime",
+      "year": "2019",
+      "genre": "Ação • Animação",
+      "tag": "POPULAR",
+      "poster": "/xUfRk3N5xq9xG8k5f4k5f4k5f4k.jpg",
+      "description": "Tanjiro luta para salvar sua irmã e enfrentar demônios."
+    },
+    {
+      "id": "arcane",
+      "title": "Arcane",
+      "type": "Animação",
+      "year": "2021",
+      "genre": "Ação • Fantasia",
+      "tag": "DESTAQUE",
+      "poster": "/fqldf2t8ztc9aiwn3k6mlX3tvRt.jpg",
+      "description": "Duas irmãs vivem destinos opostos em cidades rivais."
+    },
+    {
+      "id": "rick-morty",
+      "title": "Rick and Morty",
+      "type": "Desenho",
+      "year": "2013",
+      "genre": "Animação • Comédia",
+      "tag": "ADULTO",
+      "poster": "/8kOWDBK6XlPUzckuHDo3wwczyYy.jpg",
+      "description": "Viagens interdimensionais e humor fora de controle."
+    },
+    {
+      "id": "spongebob",
+      "title": "Bob Esponja",
+      "type": "Desenho",
+      "year": "1999",
+      "genre": "Infantil • Comédia",
+      "tag": "INFANTIL",
+      "poster": "/z5aQn1e7W2Y8z2V7v8V1.jpg",
+      "description": "Diversão na Fenda do Biquíni."
+    },
+    {
+      "id": "bluey",
+      "title": "Bluey",
+      "type": "Desenho",
+      "year": "2018",
+      "genre": "Infantil • Família",
+      "tag": "FAMÍLIA",
+      "poster": "/7d6EY00g1c39SGZOoCJ5Py9nNth.jpg",
+      "description": "As brincadeiras de Bluey e sua família."
+    },
+    {
+      "id": "naruto",
+      "title": "Naruto",
+      "type": "Anime",
+      "year": "2002",
+      "genre": "Ação • Anime",
+      "tag": "ANIME",
+      "poster": "/vauCEnR7CiyBd8GZWt7k7n0G5P.jpg",
+      "description": "Um jovem ninja sonha em se tornar Hokage."
+    },
+    {
+      "id": "avatar",
+      "title": "Avatar: A Lenda de Aang",
+      "type": "Desenho",
+      "year": "2005",
+      "genre": "Aventura • Animação",
+      "tag": "CLÁSSICO",
+      "poster": "/c6ZOj5p9YbY2Yx5d.jpg",
+      "description": "Aang precisa dominar os quatro elementos."
+    },
+    {
+      "id": "round-six",
+      "title": "Round 6",
+      "type": "Série",
+      "year": "2021",
+      "genre": "Suspense • Drama",
+      "tag": "EM ALTA",
+      "poster": "/1QdXdRYfktUSONkl1oD5gc6Be0s.jpg",
+      "description": "Participantes enfrentam jogos perigosos por um prêmio."
+    },
+    {
+      "id": "bridgerton",
+      "title": "Bridgerton",
+      "type": "Série",
+      "year": "2020",
+      "genre": "Romance • Drama",
+      "tag": "ROMANCE",
+      "poster": "/luoKpgVwi1E5nQsi7W0UuKHu2Rq.jpg",
+      "description": "Romances e intrigas na alta sociedade londrina."
+    },
+    {
+      "id": "yellowstone",
+      "title": "Yellowstone",
+      "type": "Série",
+      "year": "2018",
+      "genre": "Drama • Faroeste",
+      "tag": "DESTAQUE",
+      "poster": "/peNC0eyc3TQJa6x4TdKcBPNP4t0.jpg",
+      "description": "Uma família luta para proteger seu rancho."
+    }
+  ]
+}
