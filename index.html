@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#080b12"><meta name="description" content="ZUPI TV: descubra filmes, séries, desenhos e canais gratuitos em plataformas oficiais.">
+  <title>ZUPI TV — Entretenimento grátis</title>
+  <link rel="icon" href="assets/zupi-logo.webp"><link rel="manifest" href="manifest.json"><link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <a class="brand" href="#inicio" aria-label="ZUPI TV início"><img src="assets/zupi-logo.webp" alt="ZUPI TV"><span>SEU GUIA DE STREAMING</span></a>
+      <nav class="side-nav" aria-label="Navegação principal">
+        <a class="nav-link active" href="#inicio" data-nav="inicio"><i>⌂</i> Início</a>
+        <a class="nav-link" href="#plataformas" data-nav="plataformas"><i>▣</i> Plataformas grátis</a>
+        <a class="nav-link" href="#categorias" data-nav="categorias"><i>▤</i> Categorias</a>
+        <a class="nav-link" href="#favoritos" data-nav="favoritos"><i>♡</i> Minha lista</a>
+      </nav>
+      <div class="sidebar-bottom"><div class="legal-mini">Conteúdo gratuito e legal.<br>Você assiste diretamente nos serviços oficiais.</div><span>© 2026 ZUPI TV</span></div>
+    </aside>
+    <main class="main-content" id="inicio">
+      <header class="topbar"><button class="menu-toggle" id="menuToggle" aria-label="Abrir menu">☰</button><div class="top-brand"><img src="assets/zupi-logo.webp" alt="ZUPI TV"></div><div class="top-actions"><label class="search"><span>⌕</span><input id="searchInput" type="search" placeholder="Buscar categoria ou plataforma..." aria-label="Buscar"></label><button class="profile" title="ZUPI TV">Z</button></div></header>
+      <section class="hero">
+        <div class="hero-copy"><div class="eyebrow"><span class="live-dot"></span> DIVERSÃO SEM MENSALIDADE</div><h1>Seu próximo play<br><em>começa aqui.</em></h1><p>Filmes, séries, desenhos e canais ao vivo. Descubra onde assistir gratuitamente em plataformas oficiais.</p><div class="hero-buttons"><a class="btn btn-primary" href="#plataformas">EXPLORE AGORA <b>→</b></a><a class="btn btn-ghost" href="#categorias">Ver categorias</a></div><div class="hero-note">Sem mensalidade no ZUPI TV. Cada serviço possui suas próprias regras e anúncios.</div></div>
+        <div class="hero-art" aria-hidden="true"><div class="art-glow"></div><div class="screen"><div class="screen-top"><span>◉ ZUPI PLAY</span><span>GRÁTIS</span></div><div class="screen-poster p1"></div><div class="screen-poster p2"></div><div class="screen-poster p3"></div><div class="screen-poster p4"></div><div class="screen-play">▶</div></div><div class="floating-tag">▶ PLAY SEM COMPLICAÇÃO</div></div>
+      </section>
+      <section class="section" id="plataformas"><div class="section-heading"><div><span class="kicker">ASSISTA SEM PAGAR</span><h2>Plataformas gratuitas</h2><p>Escolha um serviço e continue assistindo no site ou aplicativo oficial.</p></div><a class="see-all" href="#plataformas">Ver opções <b>→</b></a></div>
+        <div class="platform-grid" id="platformGrid">
+          <article class="platform-card pluto"><div class="platform-logo pluto-logo">PLUTO<span>TV</span></div><div class="platform-info"><h3>Pluto TV</h3><p>Filmes, séries e canais ao vivo gratuitos.</p><span class="platform-tags">FILMES · SÉRIES · AO VIVO</span></div><a class="platform-go" href="https://pluto.tv/br" target="_blank" rel="noopener">ABRIR PLUTO TV <b>↗</b></a></article>
+          <article class="platform-card plex"><div class="platform-logo plex-logo">PLEX<span>▶</span></div><div class="platform-info"><h3>Plex</h3><p>Filmes, séries e canais gratuitos sob demanda.</p><span class="platform-tags">FILMES · SÉRIES · TV</span></div><a class="platform-go" href="https://watch.plex.tv/pt-BR" target="_blank" rel="noopener">ABRIR PLEX <b>↗</b></a></article>
+          <article class="platform-card runtime"><div class="platform-logo runtime-logo">RUNTIME</div><div class="platform-info"><h3>Runtime</h3><p>Filmes e séries para assistir gratuitamente.</p><span class="platform-tags">FILMES · SÉRIES</span></div><a class="platform-go" href="https://www.runtime.tv/pt-br/linear/runtime" target="_blank" rel="noopener">ABRIR RUNTIME <b>↗</b></a></article>
+          <article class="platform-card samsung"><div class="platform-logo samsung-logo">SAMSUNG<span>TV PLUS</span></div><div class="platform-info"><h3>Samsung TV Plus</h3><p>Canais gratuitos em TVs Samsung compatíveis.</p><span class="platform-tags">CANAIS AO VIVO</span></div><a class="platform-go" href="https://www.samsung.com/br/tvs/smart-tv/samsung-tv-plus/" target="_blank" rel="noopener">SAIBA MAIS <b>↗</b></a></article>
+        </div>
+      </section>
+      <section class="section" id="categorias"><div class="section-heading"><div><span class="kicker">ESCOLHA O QUE VER</span><h2>Explore por categoria</h2><p>Selecione uma categoria para encontrar opções nas plataformas gratuitas.</p></div></div>
+        <div class="category-grid" id="categoryGrid">
+          <button class="category-card cat-filmes" data-category="Filmes"><span class="cat-shade"></span><span class="cat-copy"><small>DESCUBRA</small><strong>Filmes</strong><span>Drama, ação e comédia <b>→</b></span></span></button>
+          <button class="category-card cat-series" data-category="Séries"><span class="cat-shade"></span><span class="cat-copy"><small>MARATONE</small><strong>Séries</strong><span>Histórias para acompanhar <b>→</b></span></span></button>
+          <button class="category-card cat-desenhos" data-category="Desenhos e animação"><span class="cat-shade"></span><span class="cat-copy"><small>PARA TODA A FAMÍLIA</small><strong>Desenhos</strong><span>Animações e diversão <b>→</b></span></span></button>
+          <button class="category-card cat-novelas" data-category="Novelas e dramas"><span class="cat-shade"></span><span class="cat-copy"><small>EMOÇÃO</small><strong>Novelas</strong><span>Romance e drama <b>→</b></span></span></button>
+          <button class="category-card cat-futebol" data-category="Esportes"><span class="cat-shade"></span><span class="cat-copy"><small>PAIXÃO NACIONAL</small><strong>Esportes</strong><span>Conteúdo esportivo gratuito <b>→</b></span></span></button>
+          <button class="category-card cat-canais" data-category="Canais ao vivo"><span class="cat-shade"></span><span class="cat-copy"><small>AO VIVO</small><strong>Canais ao vivo</strong><span>Programação em tempo real <b>→</b></span></span></button>
+        </div>
+      </section>
+      <section class="section favorites-section" id="favoritos"><div class="section-heading"><div><span class="kicker">GUARDADOS POR VOCÊ</span><h2>Minha lista <span class="count" id="favCount">0</span></h2><p>Salve suas plataformas favoritas para encontrar mais rápido.</p></div></div><div id="favoritesList" class="favorites-list"><div class="empty-state"><span>♡</span><strong>Sua lista está vazia</strong><p>Toque no coração de uma plataforma para salvá-la aqui.</p></div></div></section>
+      <footer><div class="footer-brand"><img src="assets/zupi-logo.webp" alt="ZUPI TV"></div><p>O ZUPI TV é um guia independente de descoberta. Não hospedamos, transmitimos ou armazenamos filmes, séries ou canais.</p><div class="footer-links"><a href="#plataformas">Plataformas</a><a href="#categorias">Categorias</a><a href="#inicio">Voltar ao topo ↑</a></div><small>© 2026 ZUPI TV · Os serviços e marcas pertencem aos seus respectivos proprietários.</small></footer>
+    </main>
+  </div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="app.js"></script>
+</body></html>
