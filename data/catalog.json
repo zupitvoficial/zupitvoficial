@@ -1,0 +1,129 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-22",
+  "sourceNote": "Seleção inicial de títulos citados em fontes públicas recentes sobre a Pluto TV Brasil. Não representa o catálogo completo; disponibilidade deve ser confirmada no serviço oficial.",
+  "items": [
+    {
+      "id": "the-walking-dead",
+      "title": "The Walking Dead",
+      "type": "Série",
+      "category": "series",
+      "groups": [
+        "em-alta",
+        "series"
+      ],
+      "description": "Sobreviventes tentam reconstruir suas vidas em um mundo dominado por mortos-vivos.",
+      "poster": "https://image.tmdb.org/t/p/w500/xf9wuDcQL5n4T5t8qPpG0Gz9e0.jpg",
+      "year": "2010",
+      "url": "https://pluto.tv/br/"
+    },
+    {
+      "id": "one-piece",
+      "title": "One Piece",
+      "type": "Anime",
+      "category": "animation",
+      "groups": [
+        "em-alta",
+        "animacao"
+      ],
+      "description": "Luffy e sua tripulação partem em busca do lendário tesouro One Piece.",
+      "poster": "https://image.tmdb.org/t/p/w500/fcXdJlbSdUEeMSJFsXKsznGwwok.jpg",
+      "year": "1999",
+      "url": "https://pluto.tv/br/"
+    },
+    {
+      "id": "naruto",
+      "title": "Naruto",
+      "type": "Anime",
+      "category": "animation",
+      "groups": [
+        "em-alta",
+        "animacao"
+      ],
+      "description": "Um jovem ninja sonha em se tornar o líder de sua vila.",
+      "poster": "https://image.tmdb.org/t/p/w500/vauCEnR7CiyBDzRCeElKkCaXi8.jpg",
+      "year": "2002",
+      "url": "https://pluto.tv/br/"
+    },
+    {
+      "id": "death-note",
+      "title": "Death Note",
+      "type": "Anime",
+      "category": "animation",
+      "groups": [
+        "animacao"
+      ],
+      "description": "Um estudante encontra um caderno com um poder sobrenatural capaz de mudar o mundo.",
+      "poster": "https://image.tmdb.org/t/p/w500/tCZFfYTIwrR7n94J6G14Y4hAFU6.jpg",
+      "year": "2006",
+      "url": "https://pluto.tv/br/"
+    },
+    {
+      "id": "south-park",
+      "title": "South Park",
+      "type": "Animação",
+      "category": "animation",
+      "groups": [
+        "em-alta",
+        "animacao"
+      ],
+      "description": "As aventuras irreverentes de quatro amigos em uma pequena cidade do Colorado.",
+      "poster": "https://image.tmdb.org/t/p/w500/iiCY2QIGSnmtVkIdjkKAfwDs0KF.jpg",
+      "year": "1997",
+      "url": "https://pluto.tv/br/"
+    },
+    {
+      "id": "blue-bloods",
+      "title": "Blue Bloods",
+      "type": "Série policial",
+      "category": "series",
+      "groups": [
+        "series"
+      ],
+      "description": "Uma família de policiais enfrenta desafios profissionais e pessoais em Nova York.",
+      "poster": "https://image.tmdb.org/t/p/w500/9xjZS2rlVxm8SFx8kPC3aIGCOYQ.jpg",
+      "year": "2010",
+      "url": "https://pluto.tv/br/"
+    },
+    {
+      "id": "pokemon",
+      "title": "Pokémon",
+      "type": "Animação",
+      "category": "animation",
+      "groups": [
+        "animacao"
+      ],
+      "description": "Treinadores e seus parceiros Pokémon vivem aventuras pelo mundo.",
+      "poster": "https://image.tmdb.org/t/p/w500/rOuGm07PxBhEsK9TaGPR20x1I4v.jpg",
+      "year": "1997",
+      "url": "https://pluto.tv/br/"
+    },
+    {
+      "id": "masterchef-brasil",
+      "title": "MasterChef Brasil",
+      "type": "Reality show",
+      "category": "documentary",
+      "groups": [
+        "em-alta",
+        "documentarios"
+      ],
+      "description": "Cozinheiros amadores disputam desafios e avaliações na cozinha.",
+      "poster": "https://image.tmdb.org/t/p/w500/1X7vow16X7CnCoexXh4H4F2yDJv.jpg",
+      "year": "2014",
+      "url": "https://pluto.tv/br/"
+    },
+    {
+      "id": "star-trek",
+      "title": "Star Trek",
+      "type": "Ficção científica",
+      "category": "series",
+      "groups": [
+        "series"
+      ],
+      "description": "Uma tripulação explora o espaço e encontra novos mundos e civilizações.",
+      "poster": "https://image.tmdb.org/t/p/w500/9vaRPXj44Q2t7ek3B5D3E3e9a2.jpg",
+      "year": "1966",
+      "url": "https://pluto.tv/br/"
+    }
+  ]
+}
